@@ -42,3 +42,4 @@ awk -F "\t" '{print $1"["$4"-"$5"]"}' cytoplasmic_filtered.gff > cytoplasmic_fil
 #Download fasta with these coords with "Retrieve/ID mapping", from "UniProtKB AC/ID" to "UniProtKB", format: FASTA (saurce list)
 
 #### Run DeepTFactor
+ccccccccccccccccccccccccccccccccccccccccccc
